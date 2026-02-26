@@ -5,6 +5,7 @@ import com.example.design.aop.aopExample.rateLimit.normal.RateLimitConfig;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.annotation.Pointcut;
 import org.aspectj.lang.reflect.MethodSignature;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -59,9 +60,13 @@ public class AdvancedRateLimitAspect {
     
     // 统计信息
     private final ConcurrentHashMap<String, RateLimitStatistics> statistics = new ConcurrentHashMap<>();
-    
-    @Around("@annotation(com.example.design.aop.aopExample.rateLimit.normal.RateLimit)")
-    public Object rateLimit(ProceedingJoinPoint joinPoint) throws Throwable {
+
+    @Pointcut("@annotation(com.example.design.aop.aopExample.rateLimit.normal.RateLimit)")
+    public void aopPoint() {
+    }
+
+    @Around("aopPoint() && @annotation(rateLimitAnnotation)")
+    public Object rateLimit(ProceedingJoinPoint joinPoint, RateLimit rateLimitAnnotation) throws Throwable {
         // 检查是否启用限流
         if (rateLimitConfig != null && !rateLimitConfig.isEnabled()) {
             return joinPoint.proceed();
@@ -69,7 +74,7 @@ public class AdvancedRateLimitAspect {
         
         MethodSignature signature = (MethodSignature) joinPoint.getSignature();
         Method method = signature.getMethod();
-        RateLimit rateLimitAnnotation = method.getAnnotation(RateLimit.class);
+//        RateLimit rateLimitAnnotation = method.getAnnotation(RateLimit.class);
         if(rateLimitAnnotation == null){
             return joinPoint.proceed();
         }

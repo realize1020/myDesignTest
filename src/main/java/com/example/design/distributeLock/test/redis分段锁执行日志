@@ -1,0 +1,362 @@
+2026-01-07 20:17:11.947  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+========== 分段锁性能测试 ==========
+2026-01-07 20:17:11.947  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 10, 分段数: 1 ---
+2026-01-07 20:17:15.613  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 10
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 1
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 3666 ms
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 314.84 ms
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 27.277686852154936
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 31484 ms
+2026-01-07 20:17:15.614  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 10, 分段数: 2 ---
+2026-01-07 20:17:17.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:17.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 10
+2026-01-07 20:17:17.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 2
+2026-01-07 20:17:17.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 1730 ms
+2026-01-07 20:17:17.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:17.345  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:17.345  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:17.345  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 172.33 ms
+2026-01-07 20:17:17.345  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 57.80346820809249
+2026-01-07 20:17:17.345  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 17233 ms
+2026-01-07 20:17:17.345  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 10, 分段数: 4 ---
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 10
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 4
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 1729 ms
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 172.13 ms
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 57.8368999421631
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 17213 ms
+2026-01-07 20:17:19.074  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 10, 分段数: 8 ---
+2026-01-07 20:17:20.795  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:20.795  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 10
+2026-01-07 20:17:20.795  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 8
+2026-01-07 20:17:20.795  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 1721 ms
+2026-01-07 20:17:20.795  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:20.795  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:20.795  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:20.795  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 171.47 ms
+2026-01-07 20:17:20.796  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 58.105752469494476
+2026-01-07 20:17:20.796  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 17147 ms
+2026-01-07 20:17:20.796  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 10, 分段数: 16 ---
+2026-01-07 20:17:22.502  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:22.502  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 10
+2026-01-07 20:17:22.502  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 16
+2026-01-07 20:17:22.502  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 1706 ms
+2026-01-07 20:17:22.502  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:22.502  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:22.502  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:22.502  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 170.03 ms
+2026-01-07 20:17:22.503  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 58.61664712778429
+2026-01-07 20:17:22.503  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 17003 ms
+2026-01-07 20:17:22.503  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 10, 分段数: 32 ---
+2026-01-07 20:17:24.248  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:24.249  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 10
+2026-01-07 20:17:24.249  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 32
+2026-01-07 20:17:24.249  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 1745 ms
+2026-01-07 20:17:24.249  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:24.249  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:24.249  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:24.249  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 173.91 ms
+2026-01-07 20:17:24.249  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 57.306590257879655
+2026-01-07 20:17:24.250  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 17391 ms
+2026-01-07 20:17:24.250  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 50, 分段数: 1 ---
+2026-01-07 20:17:24.543  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 50
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 1
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 293 ms
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 127.11 ms
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 341.29692832764505
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12711 ms
+2026-01-07 20:17:24.544  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 50, 分段数: 2 ---
+2026-01-07 20:17:24.895  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 50
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 2
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 351 ms
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 129.49 ms
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 284.90028490028493
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12949 ms
+2026-01-07 20:17:24.896  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 50, 分段数: 4 ---
+2026-01-07 20:17:25.182  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:25.182  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 50
+2026-01-07 20:17:25.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 4
+2026-01-07 20:17:25.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 286 ms
+2026-01-07 20:17:25.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:25.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:25.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:25.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 120.0 ms
+2026-01-07 20:17:25.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 349.65034965034965
+2026-01-07 20:17:25.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12000 ms
+2026-01-07 20:17:25.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 50, 分段数: 8 ---
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 50
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 8
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 287 ms
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 125.91 ms
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 348.43205574912895
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12591 ms
+2026-01-07 20:17:25.470  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 50, 分段数: 16 ---
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 50
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 16
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 290 ms
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 125.04 ms
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 344.82758620689657
+2026-01-07 20:17:25.761  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12504 ms
+2026-01-07 20:17:25.762  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 50, 分段数: 32 ---
+2026-01-07 20:17:26.103  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:26.103  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 50
+2026-01-07 20:17:26.103  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 32
+2026-01-07 20:17:26.103  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 341 ms
+2026-01-07 20:17:26.103  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:26.104  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:26.104  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:26.104  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 123.71 ms
+2026-01-07 20:17:26.104  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 293.2551319648094
+2026-01-07 20:17:26.104  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12371 ms
+2026-01-07 20:17:26.104  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 100, 分段数: 1 ---
+2026-01-07 20:17:26.279  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:26.279  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 100
+2026-01-07 20:17:26.279  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 1
+2026-01-07 20:17:26.280  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 175 ms
+2026-01-07 20:17:26.280  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:26.280  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:26.280  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:26.280  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 117.96 ms
+2026-01-07 20:17:26.281  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 571.4285714285714
+2026-01-07 20:17:26.281  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 11796 ms
+2026-01-07 20:17:26.281  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 100, 分段数: 2 ---
+2026-01-07 20:17:26.455  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:26.455  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 100
+2026-01-07 20:17:26.456  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 2
+2026-01-07 20:17:26.456  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 174 ms
+2026-01-07 20:17:26.456  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:26.456  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:26.456  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:26.456  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 121.18 ms
+2026-01-07 20:17:26.456  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 574.7126436781609
+2026-01-07 20:17:26.456  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12118 ms
+2026-01-07 20:17:26.456  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 100, 分段数: 4 ---
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 100
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 4
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 181 ms
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 124.74 ms
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 552.4861878453039
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12474 ms
+2026-01-07 20:17:26.637  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 100, 分段数: 8 ---
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 100
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 8
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 174 ms
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 120.46 ms
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 574.7126436781609
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12046 ms
+2026-01-07 20:17:26.811  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 100, 分段数: 16 ---
+2026-01-07 20:17:26.996  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:26.996  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 100
+2026-01-07 20:17:26.996  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 16
+2026-01-07 20:17:26.996  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 185 ms
+2026-01-07 20:17:26.996  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:26.996  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:26.996  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:26.997  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 118.44 ms
+2026-01-07 20:17:26.997  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 540.5405405405405
+2026-01-07 20:17:26.997  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 11844 ms
+2026-01-07 20:17:26.997  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 100, 分段数: 32 ---
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 100
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 32
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 176 ms
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 123.9 ms
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 568.1818181818182
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 12390 ms
+2026-01-07 20:17:27.173  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 200, 分段数: 1 ---
+2026-01-07 20:17:27.183  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.184  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 200
+2026-01-07 20:17:27.184  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 1
+2026-01-07 20:17:27.184  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 10 ms
+2026-01-07 20:17:27.184  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.184  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.184  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.184  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.184  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.185  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.185  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 200, 分段数: 2 ---
+2026-01-07 20:17:27.196  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 200
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 2
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 11 ms
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.197  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 200, 分段数: 4 ---
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 200
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 4
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 12 ms
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.209  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.210  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 200, 分段数: 8 ---
+2026-01-07 20:17:27.222  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.222  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 200
+2026-01-07 20:17:27.222  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 8
+2026-01-07 20:17:27.222  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 12 ms
+2026-01-07 20:17:27.222  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.222  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.223  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.223  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.223  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.223  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.223  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 200, 分段数: 16 ---
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 200
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 16
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 12 ms
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.235  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 200, 分段数: 32 ---
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 200
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 32
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 12 ms
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.247  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 500, 分段数: 1 ---
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 500
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 1
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 29 ms
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.276  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 500, 分段数: 2 ---
+2026-01-07 20:17:27.309  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.309  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 500
+2026-01-07 20:17:27.309  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 2
+2026-01-07 20:17:27.309  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 33 ms
+2026-01-07 20:17:27.309  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.309  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.309  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.310  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.311  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.311  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.311  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 500, 分段数: 4 ---
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 500
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 4
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 32 ms
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.344  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 500, 分段数: 8 ---
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 500
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 8
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 31 ms
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.375  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 500, 分段数: 16 ---
+2026-01-07 20:17:27.411  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.411  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 500
+2026-01-07 20:17:27.411  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 16
+2026-01-07 20:17:27.411  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 36 ms
+2026-01-07 20:17:27.411  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.412  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.412  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.412  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.412  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.412  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:17:27.412  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 500, 分段数: 32 ---
+2026-01-07 20:17:27.444  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 分段锁测试结果:
+2026-01-07 20:17:27.444  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 500
+2026-01-07 20:17:27.444  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   分段数: 32
+2026-01-07 20:17:27.444  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 32 ms
+2026-01-07 20:17:27.444  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:17:27.444  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:17:27.444  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:17:27.444  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:17:27.444  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:17:27.445  INFO 32400 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms

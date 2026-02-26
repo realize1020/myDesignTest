@@ -1,0 +1,57 @@
+2026-01-07 20:15:35.103  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+========== 单锁性能测试 ==========
+2026-01-07 20:15:35.103  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 10 ---
+2026-01-07 20:15:39.297  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 单锁测试结果:
+2026-01-07 20:15:39.297  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 10
+2026-01-07 20:15:39.297  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 4194 ms
+2026-01-07 20:15:39.297  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:15:39.297  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:15:39.299  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:15:39.299  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 370.81 ms
+2026-01-07 20:15:39.299  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 23.843586075345733
+2026-01-07 20:15:39.299  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 37081 ms
+2026-01-07 20:15:39.299  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 50 ---
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 单锁测试结果:
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 50
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 326 ms
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 135.88 ms
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 306.7484662576687
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 13588 ms
+2026-01-07 20:15:39.625  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 100 ---
+2026-01-07 20:15:39.808  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 单锁测试结果:
+2026-01-07 20:15:39.809  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 100
+2026-01-07 20:15:39.809  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 183 ms
+2026-01-07 20:15:39.809  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 100
+2026-01-07 20:15:39.809  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:15:39.809  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: 100.0%
+2026-01-07 20:15:39.809  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: 134.47 ms
+2026-01-07 20:15:39.809  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 546.448087431694
+2026-01-07 20:15:39.809  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 13447 ms
+2026-01-07 20:15:39.809  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 200 ---
+2026-01-07 20:15:39.822  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 单锁测试结果:
+2026-01-07 20:15:39.823  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 200
+2026-01-07 20:15:39.823  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 13 ms
+2026-01-07 20:15:39.823  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:15:39.823  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:15:39.823  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:15:39.823  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:15:39.823  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:15:39.823  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
+2026-01-07 20:15:39.823  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :
+--- 并发数: 500 ---
+2026-01-07 20:15:39.855  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    : 单锁测试结果:
+2026-01-07 20:15:39.855  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   并发数: 500
+2026-01-07 20:15:39.855  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总耗时: 32 ms
+2026-01-07 20:15:39.855  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功次数: 0
+2026-01-07 20:15:39.855  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   失败次数: 0
+2026-01-07 20:15:39.855  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   成功率: NaN%
+2026-01-07 20:15:39.855  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   平均耗时: NaN ms
+2026-01-07 20:15:39.855  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   吞吐量(TPS): 0.0
+2026-01-07 20:15:39.855  INFO 38000 --- [           main] c.e.d.d.test.RedisLockPerformanceTest    :   总操作时间: 0 ms
