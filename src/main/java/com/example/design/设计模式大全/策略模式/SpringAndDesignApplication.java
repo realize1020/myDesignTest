@@ -1,8 +1,8 @@
-package com.example.design.strage;
+package com.example.design.设计模式大全.策略模式;
 
 import com.example.design.source.springsource.扩展点ApplicaionListener.MyApplicationListener;
-import com.example.design.strage.commonStrage.User;
-import com.example.design.strage.springStrage.StrategyFactory;
+import com.example.design.设计模式大全.策略模式.commonStrage.User;
+import com.example.design.设计模式大全.策略模式.springStrage.StrategyFactory;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration;

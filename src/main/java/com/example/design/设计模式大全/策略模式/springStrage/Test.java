@@ -1,6 +1,5 @@
-package com.example.design.strage.springStrage;
-
-import com.example.design.strage.commonStrage.*;
+package com.example.design.设计模式大全.策略模式.springStrage;
+import com.example.design.设计模式大全.策略模式.commonStrage.User;
 
 /**
  * 因为是Spring方式启动，所以逻辑放到spring启动类里

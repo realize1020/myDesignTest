@@ -1,4 +1,4 @@
-package com.example.design.strage.springStrage;
+package com.example.design.设计模式大全.策略模式.springStrage;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

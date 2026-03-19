@@ -1,4 +1,4 @@
-package com.example.design.strage.commonStrage;
+package com.example.design.设计模式大全.策略模式.commonStrage;
 
 
 import lombok.Data;
