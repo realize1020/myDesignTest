@@ -14,6 +14,7 @@ import java.time.Month;
 import java.time.format.DateTimeFormatter;
 import java.time.temporal.ChronoUnit;
 import java.util.Calendar;
+import java.util.GregorianCalendar;
 
 public class GapToTime {
     public static void main(String[] args) {
@@ -87,5 +88,15 @@ public class GapToTime {
             days+=calendar.getActualMaximum(Calendar.DAY_OF_YEAR);
         }
         System.out.println("未来"+cycle+"年有"+days+"天");
+
+        System.out.println("------------------------------------------------------------------");
+        System.out.println("判断一天内是否在工作时间内");
+        GregorianCalendar gregorianCalendar = new GregorianCalendar();
+        int hour = gregorianCalendar.get(Calendar.HOUR_OF_DAY);
+        if (hour > 22 || hour < 7) {
+            System.out.println("打烊时间不工作，AI 下班了！");
+        }else{
+            System.out.println("工作时间，AI 上班了！");
+        }
     }
 }
