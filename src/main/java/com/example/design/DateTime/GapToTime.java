@@ -91,6 +91,20 @@ public class GapToTime {
 
         System.out.println("------------------------------------------------------------------");
         System.out.println("判断一天内是否在工作时间内");
+        /**
+         * // Calendar.getInstance() 默认返回的就是 GregorianCalendar 实例
+         * Calendar calendar = Calendar.getInstance(); // 实际是 GregorianCalendar
+         *
+         * // 也可以直接创建
+         * GregorianCalendar gc = new GregorianCalendar();
+         *
+         * 现代替代方案：
+         * 在 Java 8+ 中，推荐使用新的日期时间 API（java.time 包）：
+         * LocalDateTime
+         * ZonedDateTime
+         * Instant
+         * 这些新 API 更加简洁、线程安全且易于使用。你的代码中也大量使用了这些新 API（如 LocalDateTime.now()）。
+         */
         GregorianCalendar gregorianCalendar = new GregorianCalendar();
         int hour = gregorianCalendar.get(Calendar.HOUR_OF_DAY);
         if (hour > 22 || hour < 7) {
